@@ -24,7 +24,7 @@ export const metadata: Metadata = {
       "Full Stack Developer & Competitive Programmer. Building interactive web experiences through thoughtful UI design and problem-solving.",
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: "/profile.png",
   },
 };
 

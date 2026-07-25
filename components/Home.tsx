@@ -90,7 +90,7 @@ export default function HomePage() {
             const newTheme = resolvedTheme === 'dark' ? 'light' : 'dark';
             startAnimationAndTransition(() => setTheme(newTheme), resolvedTheme as 'light' | 'dark', 'circle', e?.clientX, e?.clientY);
         } else if (id === 'resume') {
-            window.open('https://drive.google.com/file/d/1IAHg6PGLGMq095PjjW5N56qjJNKDoHIl/view?usp=sharing', '_blank');
+            window.open('https://drive.google.com/file/d/12vgX1k3qcb0Bn7v1uHUrZAIeMtPBP0s_/view?usp=sharing', '_blank');
         } else {
             document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
         }

@@ -140,9 +140,13 @@ export const HomeSection = () => {
                             >
                                 {/* Gradient ring behind photo */}
                                 <div className="absolute -inset-1 rounded-full bg-gradient-to-br from-green-400 via-emerald-500 to-teal-600 opacity-50 blur-sm" />
-                                {/* Profile initials as placeholder */}
-                                <div className="relative w-full h-full rounded-full bg-gradient-to-br from-green-400 via-emerald-500 to-teal-600 flex items-center justify-center">
-                                    <span className="text-white text-3xl md:text-4xl font-bold select-none">R</span>
+                                {/* Profile photo */}
+                                <div className="relative w-full h-full rounded-full bg-emerald-500/10 flex items-center justify-center overflow-hidden">
+                                    <img
+                                        src="/profile.png"
+                                        alt="Ruchir Dhanawade"
+                                        className="w-full h-full object-cover"
+                                    />
                                 </div>
                             </motion.div>
                         </div>
