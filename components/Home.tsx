@@ -15,6 +15,7 @@ import { BlurFade } from './ui/blur-fade';
 import { AnimatedGridPattern } from './ui/animated-grid-pattern';
 
 import { AboutSection } from './sections/AboutSection';
+import { ExperienceSection } from './sections/ExperienceSection';
 import { CPStatsSection } from './sections/CPStatsSection';
 import { JourneySection } from './sections/JourneySection';
 import { SkillsSection } from './sections/SkillsSection';
@@ -98,7 +99,7 @@ export default function HomePage() {
 
     // Scroll spy
     useEffect(() => {
-        const sections = ['home', 'about', 'cpstats', 'education', 'skills', 'projects'];
+        const sections = ['home', 'about', 'experience', 'cpstats', 'education', 'skills', 'projects'];
         if (observerRef.current) observerRef.current.disconnect();
         observerRef.current = new IntersectionObserver(
             (entries) => { entries.forEach((e) => { if (e.isIntersecting) setActiveTab(e.target.id); }); },
@@ -222,6 +223,10 @@ export default function HomePage() {
                     {/* Rest of sections */}
                     <section id="about">
                         <AboutSection />
+                    </section>
+
+                    <section id="experience">
+                        <ExperienceSection />
                     </section>
 
                     <section id="cpstats">
