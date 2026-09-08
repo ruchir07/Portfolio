@@ -60,7 +60,7 @@ const socialLinks = [
     { icon: 'github', href: 'https://github.com/ruchir07', label: 'GitHub' },
     { icon: 'leetcode', href: 'https://leetcode.com/u/Ruchir73', label: 'LeetCode' },
     { icon: 'x', href: 'https://x.com/DhanawadeR20659', label: 'X' },
-    { icon: 'linkedin', href: 'https://www.linkedin.com/in/ruchir-sharma-a9b4b5252/', label: 'LinkedIn' },
+    { icon: 'linkedin', href: 'https://www.linkedin.com/in/ruchirdhanawade', label: 'LinkedIn' },
     { icon: 'gmail', href: 'mailto:ruchir.dhanawade@gmail.com', label: 'Email' },
 ];
 
